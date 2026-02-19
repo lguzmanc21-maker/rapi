@@ -1,0 +1,25 @@
+class Pedido:
+    def _init_(self, nombre, direccion, telefono, peso_kg):
+        self.nombre = nombre
+        self.direccion = direccion
+        self.telefono = telefono
+        self.peso_kg = peso_kg
+
+    def mostrar_pedido(self):
+        print("\n--- DATOS DEL PEDIDO ---")
+        print("Cliente:", self.nombre)
+        print("Dirección:", self.direccion)
+        print("Teléfono:", self.telefono)
+        print("Peso (kg):", self.peso_kg)
+
+
+
+print("=== SMART DELIVERY ===")
+
+nombre = input("Nombre del cliente: ")
+direccion = input("Dirección: ")
+telefono = input("Teléfono: ")
+peso = float(input("Peso del paquete (kg): "))
+
+pedido = Pedido(nombre, direccion, telefono, peso)
+pedido.mostrar_pedido()
